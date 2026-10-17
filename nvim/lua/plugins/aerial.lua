@@ -13,6 +13,9 @@ return {
 				max_width = 1,
 				min_width = { 0.7, 100 },
 			},
+      layout = {
+        min_width = 50,
+      }
 		})
 	end,
 }
