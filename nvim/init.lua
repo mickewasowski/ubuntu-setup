@@ -19,3 +19,13 @@ require("lazy").setup({
 	{ import = "plugins" },
 	{ import = "plugins.lsp" },
 })
+
+vim.api.nvim_create_autocmd("FileType", {
+    pattern = { "go", "markdown" },
+    callback = function()
+        vim.treesitter.start()
+    end,
+})
+
+vim.opt.mouse = "a"
+vim.opt.mousescroll = "ver:15,hor:6"
